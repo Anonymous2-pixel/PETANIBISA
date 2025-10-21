@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Cerdas Tanam Petani Modern</title>
+    <link rel="stylesheet" href="css/style.css"> 
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">🌾 Modernisasi Pertanian: Dari Cangkul ke Smartphone</div>
+        <nav>
+            <a href="#kalkulator">Jadwal Tanam</a>
+            <a href="#pemupukan">Panduan Pupuk</a>
+            <a href="#iklim">Tips Iklim</a>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="kalkulator" class="card primary-card">
+            <h2>Hitung Jadwal Tanam & Panen Ideal</h2>
+            <p>Rencanakan masa tanam Anda untuk hasil optimal. Sistem ini memberikan estimasi berdasarkan komoditas.</p>
+            
+            <div class="form-group">
+                <label for="tanaman-pilih">Pilih Komoditas:</label>
+                <select id="tanaman-pilih">
+                    <option value="" disabled selected>-- Pilih Tanaman --</option>
+                    <option value="90">Padi (± 90 hari)</option> 
+                    <option value="75">Jagung (± 75 hari)</option>
+                    <option value="45">Cabai Rawit (± 45 hari)</option>
+                    <option value="30">Sawi (± 30 hari)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="tanggal-mulai">Tanggal Rencana Tanam:</label>
+                <input type="date" id="tanggal-mulai" required>
+            </div>
+
+            <button id="hitung-btn" class="btn primary-btn">Cek Jadwal & Rekomendasi</button>
+
+            <div id="hasil-rekomendasi" class="result-box hidden">
+                <h4>Hasil Rekomendasi Anda:</h4>
+                <p>Panen Ideal: <strong id="tgl-panen">...</strong></p>
+                
+                <p class="alert-message" id="iklim-warning"></p>
+
+                <div id="rekomendasi-pupuk">
+                    <h5>Panduan Pemupukan Dasar:</h5>
+                    <ul id="pupuk-list">
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="pemupukan" class="card secondary-section">
+            <h2>Panduan Dasar Pemupukan 🧪</h2>
+            <p>Pemupukan yang tepat waktu adalah investasi terbaik. Selalu perhatikan dosis dan jenis pupuk berdasarkan fase tanaman:</p>
+            
+            <div class="tip-box">
+                <h4>🌱 Fase Vegetatif (Awal Pertumbuhan)</h4>
+                <p>
+                    Fase ini fokus pada pembentukan akar, batang, dan daun. Kebutuhan utamanya adalah Nitrogen tinggi dan Fosfor cukup tinggi (rasio NPK ideal umumnya 2:1:1 atau 3:1:1). 
+                    Gunakan pupuk seperti Urea/ZA atau NPK majemuk yang mengutamakan Nitrogen (contoh: NPK 20-10-10). 
+                    Aplikasi melalui kocor atau tabur rutin (7-14 hari sekali), dimulai sekitar 7-15 hari setelah tanam.
+                </p>
+            </div>
+            
+            <div class="tip-box">
+                <h4>🌶️ Fase Generatif (Pembungaan & Berbuah)</h4>
+                <p>
+                    Fase ini berfokus pada bunga, buah, dan biji. Kebutuhan nutrisi beralih ke Fosfor (P) dan Kalium (K) yang sangat tinggi (rasio NPK umum: 1:2:3 atau 1:3:3), sementara N diturunkan. 
+                    Gunakan pupuk seperti KNO3 Putih (tinggi K) atau MKP (Mono Kalium Fosfat). 
+                    Aplikasi dapat dilakukan dengan kocor atau semprot daun (foliar) secara rutin untuk mencegah kerontokan bunga dan meningkatkan kualitas buah.
+                </p>
+            </div>
+        </section>
+
+        <section id="iklim" class="card secondary-section">
+            <h2>Tips Menghindari Risiko Iklim</h2>
+            <p>Indonesia memiliki dua musim yang harus diwaspadai petani cerdas:</p>
+            
+            <div class="tip-box alert-red">
+                <h4>Risiko Hujan Ekstrem & Kemarau Ekstrem:</h4>
+                <p>
+                    Untuk meminimalkan kerugian akibat iklim ekstrem, petani cerdas perlu melakukan penyesuaian: saat Hujan Ekstrem, pastikan drainase lahan berfungsi optimal untuk menghindari genangan air dan aplikasi fungisida untuk mencegah jamur; sementara saat Kemarau Ekstrem, prioritaskan pemilihan varietas tahan kering, terapkan sistem irigasi tetes atau sprinkler yang efisien, dan tingkatkan penggunaan pupuk organik untuk menjaga daya serap air tanah.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Petani Cerdas.Yang berpacu dalam modernisasi.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
